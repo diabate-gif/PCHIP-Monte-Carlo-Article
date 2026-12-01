@@ -7,11 +7,11 @@ Code accompanying the revised manuscript PAPER024731-1 (IJITCS).
 | File | Content |
 |---|---|
 | `pchipmc.py` | Operator: PCHIP interpolation, Monte Carlo propagation, pseudo-gap calibration of the interpolation error, node-error model, metrics |
-| `exp.py` | Validation and reviewer experiments: leave-one-year-out cross-validation, block split, datum-offset sensitivity, ablation, bootstrap tests, residual analysis, extremes, pseudo-gap benchmark |
+| `exp.py` | Validation and experiments: leave-one-year-out cross-validation, block split, datum-offset sensitivity, ablation, bootstrap tests, residual analysis, extremes, pseudo-gap benchmark |
 | `conv.py` | Execution times, convergence with the number of Monte Carlo trials M, JCGM 101 numerical-tolerance check |
 | `figs.py` | Figures of the manuscript (300 dpi) |
 | `data/alti.csv` | DAHITI series (DATE; WATER_LEVEL; WSE_U), 205 observations, 2015-08-03 to 2025-12-21 |
-| `data/insitu.csv` | CIE gauge series (DATE; IN_SITU_WL), daily, 2015-08-03 to 2022-04-20 (not redistributable without CIE agreement) |
+| `data/insitu.csv` | In situ series (DATE; IN_SITU_WL), daily, 2015-08-03 to 2022-04-20 (not redistributable without institutionnal agreements) |
 
 ## Reproduce
 
