@@ -1,4 +1,4 @@
-# PCHIP–Monte Carlo reconstruction of altimetric water levels (Kossou Lake)
+# Hybrid PCHIP - Monte Carlo Operator with Probabilistic Uncertainty Envelope for Continuous Reconstruction of Altimetric Water Level Time Series: Application to Kossou Lake, Côte d’Ivoire 
 
 Code accompanying the revised manuscript PAPER024731-1 (IJITCS).
 
